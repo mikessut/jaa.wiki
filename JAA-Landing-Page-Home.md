@@ -7,7 +7,10 @@ Welcome to the jaa wiki!
 * Host annual KBJC fly-in and pancake breakfast
 * Social gatherings for tenants
 
-Links (TODO: fill out links):
+## Links 
+
+(TODO: fill out links)
+
 * Pay dues
 * Request to be added to tenant group email list
 * Get added to SMS list
